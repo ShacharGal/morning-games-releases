@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.1",
-  "apk": "apk/MorningGames-1.5.1.apk",
-  "notes": "Fixes updating on phones (like Samsung) that block silent self-updates: Android now asks you to confirm, and if that still fails the app opens Android's own installer."
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apk": "apk/MorningGames-1.6.apk",
+  "notes": "Now also records how you did against everyone else: Krillion's \"better than X% of players\", Farflung's \"further than X%\" and Wonderhop's place. Each game's stats page has a new \"Against everyone\" chart."
 }
