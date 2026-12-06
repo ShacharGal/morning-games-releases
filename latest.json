@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "apk/MorningGames-1.4.apk",
-  "notes": "Krillion scores are read correctly now. If any game's score isn't picked up, tap the result and point at the right number once."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "apk/MorningGames-1.5.apk",
+  "notes": "Krillion, Farflung and Wonderhop scores are now read exactly the way each game shares them: every prompt's rarity tier, Farflung's km, and each Wonderhop mode. Their stats pages have new charts: prompt by prompt, how rare your answers are, and Wonderhop by mode."
 }
