@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "apk/MorningGames-1.5.apk",
-  "notes": "Krillion, Farflung and Wonderhop scores are now read exactly the way each game shares them: every prompt's rarity tier, Farflung's km, and each Wonderhop mode. Their stats pages have new charts: prompt by prompt, how rare your answers are, and Wonderhop by mode."
+  "versionCode": 7,
+  "versionName": "1.5.1",
+  "apk": "apk/MorningGames-1.5.1.apk",
+  "notes": "Fixes updating on phones (like Samsung) that block silent self-updates: Android now asks you to confirm, and if that still fails the app opens Android's own installer."
 }
